@@ -12,7 +12,7 @@
     "build": "rsbuild build",
     "preview": "rsbuild preview",
     "typecheck": "tsc --noEmit",
-    "test:unit": "node --import ./tests/register.mjs --test tests/",
+    "test:unit": "node --import ./tests/register.mjs --test \"tests/*.test.ts\"",
     "guard": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/design_guard.ps1"
   },
   "dependencies": {
